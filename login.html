@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SHIVA Interiors | Client Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">SHIVA Interiors</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Client Login</a>
+  </nav>
+</header>
+
+<section class="main">
+  <h1 class="section-title">Client Login</h1>
+  <p>Existing clients can log in to check their project mood boards and updates.</p>
+
+  <div id="error" class="error"></div>
+
+  <form onsubmit="validateLogin(event)">
+    <label for="email">Email</label>
+    <input id="email" type="text" placeholder="you@example.com">
+
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="Min 6 characters">
+
+    <button class="btn" type="submit">Login</button>
+  </form>
+
+  <p style="margin-top:10px;font-size:12px;">
+    
+  </p>
+</section>
+
+<footer>
+  &copy; 2025 SHIVA Interiors. All rights reserved.
+</footer>
+
+<script>
+  function validateLogin(e) {
+    e.preventDefault(); // stop form from reloading page
+
+    const email = document.getElementById('email').value.trim();
+    const pass = document.getElementById('password').value.trim();
+    const errorBox = document.getElementById('error');
+    let msg = "";
+
+    if (email === "" || pass === "") {
+      msg = "All fields are required.";
+    } else if (!email.includes("@") || ! email.includes(".")) {
+      msg = "Please enter a valid email address.";
+    } else if (pass.length < 6) {
+      msg = "Password must be at least 6 characters.";
+    }
+
+    if (msg) {
+      errorBox.textContent = msg;
+    } else {
+      errorBox.textContent = "";
+      alert("Login successful (demo only).");
+      e.target.reset();
+    }
+  }
+</script>
+</body>
+</html>

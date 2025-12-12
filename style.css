@@ -1,0 +1,192 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #8c1313;
+  line-height: 1.5;
+}
+h1 {
+  color: #1b0000;
+}
+h2 {
+  color: blueviolet;
+}
+
+header {
+  background: #111;
+  color: #0008ff;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.main {
+  padding: 25px 30px;
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+  min-height: 70vh;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1 1 260px;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #c49a6c;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.hero img {
+  flex: 1 1 260px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+.section-title {
+  font-size: 20px;
+  margin: 25px 0 10px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.card {
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 10px;
+  flex: 1 1 280px;
+  border: 1px solid #eee;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 13px;
+}
+
+/* simple list on services page */
+ul {
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+/* forms */
+form {
+  max-width: 420px;
+  margin-top: 10px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  margin: 6px 0 2px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  background: #111;
+  color: #fff;
+}
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.hero-text {
+    width: 55%;   /* text on left */
+}
+
+.hero-image img {
+    width: 350px;     /* adjust size */
+    border-radius: 10px;
+}
